@@ -23,9 +23,9 @@ add_include_folder(vendor/include)
 
 
 cmake_minimum_required(VERSION 3.21)
-set(AUTHOR_NAME "Edzio")
-set(PRODUCT_NAME "SimpleTextViewer")
-set(BEAUTIFUL_NAME "Simple Text Viewer")
+set(AUTHOR_NAME "Enxy")
+set(PRODUCT_NAME "EnIniConfig")
+set(BEAUTIFUL_NAME "En Ini Configuration")
 
 project(${PRODUCT_NAME} VERSION 1.0.0.0 LANGUAGES CXX)
 set(CMAKE_CXX_STANDARD 23)
